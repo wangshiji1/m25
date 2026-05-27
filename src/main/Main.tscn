@@ -1,0 +1,86 @@
+[gd_scene load_steps=2 format=3 uid="uid://cpixel_level_editor_main"]
+
+[ext_resource type="Script" path="res://src/main/Main.gd" id="1_main"]
+
+[node name="Main" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_main")
+
+[node name="RootVBox" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ToolbarContainer" type="HBoxContainer" parent="RootVBox"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+
+[node name="HSplitter" type="HSplitter" parent="RootVBox"]
+layout_mode = 2
+
+[node name="LeftPanel" type="VBoxContainer" parent="RootVBox/HSplitter"]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+
+[node name="TilePaletteLabel" type="Label" parent="RootVBox/HSplitter/LeftPanel"]
+text = "地块选择"
+layout_mode = 2
+
+[node name="TilePaletteContainer" type="VBoxContainer" parent="RootVBox/HSplitter/LeftPanel"]
+layout_mode = 2
+
+[node name="LayerLabel" type="Label" parent="RootVBox/HSplitter/LeftPanel"]
+text = "图层管理"
+layout_mode = 2
+
+[node name="LayerPanelContainer" type="VBoxContainer" parent="RootVBox/HSplitter/LeftPanel"]
+layout_mode = 2
+
+[node name="CenterContainer" type="VBoxContainer" parent="RootVBox/HSplitter"]
+custom_minimum_size = Vector2(800, 0)
+layout_mode = 2
+
+[node name="MainViewContainer" type="SubViewportContainer" parent="RootVBox/HSplitter/CenterContainer"]
+layout_mode = 2
+stretch = true
+
+[node name="RightPanel" type="VBoxContainer" parent="RootVBox/HSplitter"]
+custom_minimum_size = Vector2(250, 0)
+layout_mode = 2
+
+[node name="TriggerLabel" type="Label" parent="RootVBox/HSplitter/RightPanel"]
+text = "触发器"
+layout_mode = 2
+
+[node name="TriggerPanelContainer" type="VBoxContainer" parent="RootVBox/HSplitter/RightPanel"]
+layout_mode = 2
+
+[node name="EventLabel" type="Label" parent="RootVBox/HSplitter/RightPanel"]
+text = "事件"
+layout_mode = 2
+
+[node name="EventPanelContainer" type="VBoxContainer" parent="RootVBox/HSplitter/RightPanel"]
+layout_mode = 2
+
+[node name="AdvancedLabel" type="Label" parent="RootVBox/HSplitter/RightPanel"]
+text = "高级功能"
+layout_mode = 2
+
+[node name="AdvancedPanelContainer" type="VBoxContainer" parent="RootVBox/HSplitter/RightPanel"]
+layout_mode = 2
+
+[node name="LogLabel" type="Label" parent="RootVBox/HSplitter/RightPanel"]
+text = "日志"
+layout_mode = 2
+
+[node name="LogPanelContainer" type="VBoxContainer" parent="RootVBox/HSplitter/RightPanel"]
+custom_minimum_size = Vector2(0, 150)
+layout_mode = 2
